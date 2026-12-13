@@ -57,14 +57,22 @@ Issues and pull requests are also welcome.
 
 ## Citation
 
-If you find S2S-Arena useful, please cite our paper. The final ACL proceedings citation will be updated once available.
+If you find S2S-Arena useful, please cite the [published ACL 2026 paper](https://aclanthology.org/2026.acl-long.1615/).
 
 ```bibtex
-@inproceedings{jiang2026s2sarena,
-  title     = {S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models},
-  author    = {Jiang, Feng and Lin, Zhiyu and Bu, Fan and Du, Yuhao and Wang, Benyou and Li, Haizhou},
-  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics},
-  year      = {2026}
+@inproceedings{jiang-etal-2026-s2s,
+  title = {{S}2{S}-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models},
+  author = {Jiang, Feng and Lin, Zhiyu and Liu, Yiyang and Xue, Liumeng and Bu, Fan and Du, Yuhao and Chen, Xiangying and Wang, Benyou and Li, Haizhou},
+  editor = {Liakata, Maria and Moreira, Viviane P. and Zhang, Jiajun and Jurgens, David},
+  booktitle = {Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)},
+  month = jul,
+  year = {2026},
+  address = {San Diego, California, United States},
+  publisher = {Association for Computational Linguistics},
+  url = {https://aclanthology.org/2026.acl-long.1615/},
+  doi = {10.18653/v1/2026.acl-long.1615},
+  pages = {34962--34978},
+  isbn = {979-8-89176-390-6}
 }
 ```
 
